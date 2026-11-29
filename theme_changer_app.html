@@ -3323,62 +3323,49 @@
       align-items: center;
       justify-content: center;
       padding: 24px;
-      background: radial-gradient(circle at 50% 25%, rgba(18, 22, 40, 0.96), rgba(4, 5, 12, 0.99));
-      backdrop-filter: blur(48px) saturate(180%);
-      -webkit-backdrop-filter: blur(48px) saturate(180%);
-      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), filter 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      background: rgba(0, 0, 0, 0.18);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), filter 0.75s cubic-bezier(0.16, 1, 0.3, 1);
       will-change: opacity, transform, filter;
     }
 
     .demo-intro-overlay.dismissed {
       opacity: 0;
-      transform: scale(1.035);
-      filter: blur(24px);
+      transform: scale(1.04);
+      filter: blur(16px);
       pointer-events: none;
     }
 
-    /* Atmospheric Glow Behind Intro */
+    /* Atmospheric Glow Behind Intro - Disabled */
     .demo-intro-glow {
-      position: absolute;
-      width: 700px;
-      height: 500px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(66, 133, 244, 0.22) 0%, rgba(139, 92, 246, 0.16) 40%, rgba(236, 72, 153, 0.08) 65%, transparent 75%);
-      filter: blur(80px);
-      pointer-events: none;
-      animation: demoIntroPulse 7s ease-in-out infinite alternate;
-    }
-
-    @keyframes demoIntroPulse {
-      0% { transform: scale(0.92) translate(-25px, -15px); opacity: 0.7; }
-      100% { transform: scale(1.12) translate(25px, 15px); opacity: 1; }
+      display: none;
     }
 
     /* Main Intro Card */
     .demo-intro-card {
       position: relative;
-      max-width: 720px;
-      width: 100%;
-      background: rgba(18, 21, 35, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-top-color: rgba(255, 255, 255, 0.28);
+      max-width: 440px;
+      width: calc(100% - 48px);
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(32px) saturate(180%);
+      -webkit-backdrop-filter: blur(32px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-top: 1px solid rgba(255, 255, 255, 0.32);
       box-shadow: 
-        0 36px 90px rgba(0, 0, 0, 0.75),
-        0 1px 2px rgba(255, 255, 255, 0.2) inset,
-        0 0 0 1px rgba(255, 255, 255, 0.05);
-      border-radius: 30px;
-      padding: 42px 48px;
+        0 30px 80px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      border-radius: 24px;
+      padding: 36px 40px;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      backdrop-filter: blur(36px);
-      -webkit-backdrop-filter: blur(36px);
-      animation: demoCardEntrance 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation: demoCardEntrance 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     @keyframes demoCardEntrance {
-      0% { opacity: 0; transform: translateY(36px) scale(0.95); }
+      0% { opacity: 0; transform: translateY(20px) scale(0.96); }
       100% { opacity: 1; transform: translateY(0) scale(1); }
     }
 
@@ -3389,9 +3376,9 @@
       gap: 8px;
       padding: 6px 16px;
       border-radius: 999px;
-      background: rgba(66, 133, 244, 0.12);
-      border: 1px solid rgba(66, 133, 244, 0.3);
-      color: #93c5fd;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #ffffff;
       font-size: 11px;
       font-weight: 600;
       letter-spacing: 0.08em;
@@ -3400,11 +3387,11 @@
     }
 
     .demo-pulse-dot {
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
-      background: #38bdf8;
-      box-shadow: 0 0 10px #38bdf8;
+      background: #ffffff;
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
       animation: demoPulseDot 2s infinite;
     }
 
@@ -3415,121 +3402,22 @@
 
     /* Titles */
     .demo-intro-title {
-      font-size: 34px;
+      font-size: 26px;
       font-weight: 700;
-      letter-spacing: -0.03em;
+      letter-spacing: -0.02em;
       color: #ffffff;
-      margin: 0 0 6px 0;
+      margin: 0 0 4px 0;
       line-height: 1.15;
     }
 
     .demo-intro-title-sub {
-      font-size: 23px;
-      font-weight: 600;
-      background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 50%, #f472b6 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 14px;
-      display: block;
-    }
-
-    .demo-intro-desc {
-      font-size: 14px;
-      line-height: 1.6;
-      color: rgba(255, 255, 255, 0.72);
-      max-width: 590px;
-      margin: 0 0 22px 0;
-    }
-
-    /* Notice Box (Disclaimer Obrigatório da Demo Frontend Only) */
-    .demo-intro-notice {
-      width: 100%;
-      background: rgba(14, 21, 38, 0.75);
-      border: 1px solid rgba(96, 165, 250, 0.28);
-      border-radius: 18px;
-      padding: 16px 22px;
-      text-align: left;
-      display: flex;
-      gap: 15px;
-      align-items: flex-start;
-      margin-bottom: 24px;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-    }
-
-    .demo-intro-notice svg {
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .demo-notice-title {
-      font-size: 13px;
-      font-weight: 600;
-      color: #93c5fd;
-      margin-bottom: 5px;
-      letter-spacing: -0.01em;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .demo-notice-text {
-      font-size: 12.5px;
-      line-height: 1.55;
-      color: rgba(255, 255, 255, 0.78);
-      margin: 0 0 6px 0;
-    }
-
-    .demo-notice-sub {
       font-size: 12px;
-      line-height: 1.5;
+      font-weight: 500;
+      letter-spacing: 1.5px;
       color: rgba(255, 255, 255, 0.65);
-      margin: 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding-top: 6px;
-    }
-
-    .demo-notice-sub strong {
-      color: #cbd5e1;
-    }
-
-    /* Feature Grid */
-    .demo-intro-features {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      width: 100%;
-      margin-bottom: 26px;
-    }
-
-    .demo-feature-item {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      padding: 12px 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 4px;
-      transition: all 0.25s ease;
-    }
-
-    .demo-feature-item:hover {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.18);
-      transform: translateY(-2px);
-    }
-
-    .demo-feature-num {
-      font-size: 16px;
-      font-weight: 700;
-      color: #ffffff;
-      letter-spacing: -0.02em;
-    }
-
-    .demo-feature-label {
-      font-size: 11px;
-      color: rgba(255, 255, 255, 0.58);
-      white-space: nowrap;
+      margin-bottom: 24px;
+      display: block;
+      text-transform: uppercase;
     }
 
     /* Action Button & Timer */
@@ -3542,26 +3430,27 @@
     }
 
     .demo-start-btn {
-      background: linear-gradient(135deg, #2563eb, #1d4ed8);
-      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       color: #ffffff;
-      font-size: 14.5px;
+      font-size: 13.5px;
       font-weight: 600;
-      padding: 14px 36px;
+      padding: 12px 28px;
       border-radius: 999px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.38);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      gap: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      transition: all 0.2s ease;
       outline: none;
     }
 
     .demo-start-btn:hover {
-      transform: translateY(-2px) scale(1.02);
-      box-shadow: 0 16px 36px rgba(37, 99, 235, 0.55);
-      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.35);
     }
 
     .demo-start-btn:active {
@@ -3577,9 +3466,9 @@
     }
 
     .demo-timer-progress-track {
-      width: 240px;
+      width: 220px;
       height: 3px;
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.12);
       border-radius: 999px;
       overflow: hidden;
     }
@@ -3587,13 +3476,14 @@
     .demo-timer-progress-fill {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, #60a5fa, #a855f7);
+      background: #ffffff;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
       transition: width 0.1s linear;
     }
 
     .demo-timer-caption {
       font-size: 11.5px;
-      color: rgba(255, 255, 255, 0.48);
+      color: rgba(255, 255, 255, 0.6);
       display: flex;
       align-items: center;
       gap: 8px;
@@ -3602,7 +3492,7 @@
     .demo-timer-caption button {
       background: none;
       border: none;
-      color: #93c5fd;
+      color: #ffffff;
       cursor: pointer;
       font-size: 11.5px;
       text-decoration: underline;
@@ -3651,11 +3541,11 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      background: rgba(37, 99, 235, 0.15);
-      border: 1px solid rgba(96, 165, 250, 0.3);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
       padding: 6px 14px;
       border-radius: 999px;
-      color: #93c5fd;
+      color: #ffffff;
       font-size: 11.5px;
       font-weight: 500;
       cursor: pointer;
@@ -3663,8 +3553,8 @@
     }
 
     .demo-mode-badge-btn:hover {
-      background: rgba(37, 99, 235, 0.28);
-      border-color: rgba(96, 165, 250, 0.55);
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.35);
       color: #ffffff;
       transform: translateY(-1px);
     }
@@ -3673,8 +3563,8 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #38bdf8;
-      box-shadow: 0 0 8px #38bdf8;
+      background: #ffffff;
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
     }
 
   </style>
@@ -3689,9 +3579,8 @@
   </div>
   <div id="bg-overlay"></div>
 
-  <!-- DEMO INTRO SCREEN (APPLE LIQUID GLASS & KEYNOTE VISIONOS) -->
+  <!-- DEMO INTRO SCREEN (APPLE LIQUID GLASS & PURE MINIMALIST) -->
   <div id="demoIntroOverlay" class="demo-intro-overlay">
-    <div class="demo-intro-glow"></div>
     <div class="demo-intro-card">
       <div class="demo-intro-pill">
         <span class="demo-pulse-dot"></span>
@@ -3701,53 +3590,11 @@
       <h1 class="demo-intro-title">Google Antigravity</h1>
       <span class="demo-intro-title-sub">Theme Studio &amp; Font Center</span>
 
-      <p class="demo-intro-desc">
-        A central definitiva de customização visual, orquestração de agentes e fila de tarefas para o ecossistema Google Antigravity.
-      </p>
-
-      <!-- Caixa de Aviso de Demonstração (Frontend-Only) -->
-      <div class="demo-intro-notice">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="10"></circle>
-          <line x1="12" y1="16" x2="12" y2="12"></line>
-          <line x1="12" y1="8" x2="12.01" y2="8"></line>
-        </svg>
-        <div style="flex:1;">
-          <div class="demo-notice-title">Demonstração Interativa (Frontend-Only)</div>
-          <p class="demo-notice-text">
-            Esta é uma <strong>instância demonstrativa estática</strong> para exibição de portfólio profissional de software. O painel opera <em>100% de forma autônoma no navegador</em> sem conexão ao servidor CDP em tempo real (porta 48123).
-          </p>
-          <p class="demo-notice-sub">
-            ✦ <strong>Nota de Escopo:</strong> A seleção de temas ou fontes atualiza a interface e a área de pré-visualização, mas <em>não altera arquivos de sistema ou editores reais</em>.
-          </p>
-        </div>
-      </div>
-
-      <!-- Feature Grid -->
-      <div class="demo-intro-features">
-        <div class="demo-feature-item">
-          <span class="demo-feature-num">31</span>
-          <span class="demo-feature-label">Temas de Elite</span>
-        </div>
-        <div class="demo-feature-item">
-          <span class="demo-feature-num">13</span>
-          <span class="demo-feature-label">Fontes com Ligaduras</span>
-        </div>
-        <div class="demo-feature-item">
-          <span class="demo-feature-num">6</span>
-          <span class="demo-feature-label">Shaders WebGL</span>
-        </div>
-        <div class="demo-feature-item">
-          <span class="demo-feature-num">Liquid Glass</span>
-          <span class="demo-feature-label">Apple visionOS UI</span>
-        </div>
-      </div>
-
       <!-- Action Button & Countdown -->
       <div class="demo-intro-actions">
         <button type="button" class="demo-start-btn" onclick="startDemoExperience()">
-          <span>Explorar Demonstração Interativa</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <span>Explorar Demonstração</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="5" y1="12" x2="19" y2="12"></line>
             <polyline points="12 5 19 12 12 19"></polyline>
           </svg>
