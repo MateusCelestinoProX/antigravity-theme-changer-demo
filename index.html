@@ -3314,7 +3314,7 @@
        PORTFOLIO DEMO SHOWCASE — APPLE LIQUID GLASS INTRO & STAGGER ANIMATIONS
        ========================================================================== */
 
-    /* Fullscreen Intro Backdrop */
+    /* Fullscreen Intro Backdrop — Soft Elegance Heavy Blur */
     .demo-intro-overlay {
       position: fixed;
       inset: 0;
@@ -3323,67 +3323,106 @@
       align-items: center;
       justify-content: center;
       padding: 24px;
-      background: rgba(0, 0, 0, 0.18);
-      backdrop-filter: none;
-      -webkit-backdrop-filter: none;
-      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), filter 0.75s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: opacity, transform, filter;
+      background: radial-gradient(circle at 50% 45%, rgba(10, 12, 20, 0.44) 0%, rgba(4, 5, 10, 0.76) 100%);
+      backdrop-filter: blur(44px) saturate(165%) brightness(0.72);
+      -webkit-backdrop-filter: blur(44px) saturate(165%) brightness(0.72);
+      transition:
+        opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        backdrop-filter 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        -webkit-backdrop-filter 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform, backdrop-filter;
     }
 
     .demo-intro-overlay.dismissed {
       opacity: 0;
-      transform: scale(1.04);
-      filter: blur(16px);
+      transform: scale(1.03);
+      backdrop-filter: blur(0px) saturate(100%) brightness(1);
+      -webkit-backdrop-filter: blur(0px) saturate(100%) brightness(1);
       pointer-events: none;
     }
 
-    /* Atmospheric Glow Behind Intro - Disabled */
+    /* Soft Elegance Atmospheric Aura Behind Glass Box */
     .demo-intro-glow {
-      display: none;
+      position: absolute;
+      width: 620px;
+      height: 420px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 32% 40%, rgba(168, 192, 255, 0.16) 0%, transparent 58%),
+        radial-gradient(circle at 68% 60%, rgba(196, 181, 253, 0.14) 0%, transparent 56%),
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 68%);
+      filter: blur(72px);
+      pointer-events: none;
+      animation: demoAuraFloat 9s ease-in-out infinite alternate;
     }
 
-    /* Main Intro Card */
+    @keyframes demoAuraFloat {
+      0% { transform: translate3d(-10px, -6px, 0) scale(0.97); opacity: 0.75; }
+      100% { transform: translate3d(10px, 8px, 0) scale(1.04); opacity: 1; }
+    }
+
+    /* Main Intro Glass Box */
     .demo-intro-card {
       position: relative;
-      max-width: 440px;
-      width: calc(100% - 48px);
-      background: rgba(255, 255, 255, 0.04);
-      backdrop-filter: blur(32px) saturate(180%);
-      -webkit-backdrop-filter: blur(32px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-top: 1px solid rgba(255, 255, 255, 0.32);
-      box-shadow: 
-        0 30px 80px rgba(0, 0, 0, 0.4),
-        inset 0 1px 0 rgba(255, 255, 255, 0.35);
-      border-radius: 24px;
-      padding: 36px 40px;
+      max-width: 472px;
+      width: calc(100% - 32px);
+      background: linear-gradient(
+        155deg,
+        rgba(255, 255, 255, 0.115) 0%,
+        rgba(255, 255, 255, 0.048) 46%,
+        rgba(255, 255, 255, 0.025) 100%
+      );
+      backdrop-filter: blur(52px) saturate(190%);
+      -webkit-backdrop-filter: blur(52px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-top: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow:
+        0 40px 100px -20px rgba(0, 0, 0, 0.68),
+        0 14px 38px -10px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.38),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+      border-radius: 30px;
+      padding: 44px 44px 36px;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      animation: demoCardEntrance 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      overflow: hidden;
+      animation: demoCardEntrance 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .demo-intro-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(ellipse 80% 45% at 50% 0%, rgba(255, 255, 255, 0.14) 0%, transparent 70%);
+      pointer-events: none;
     }
 
     @keyframes demoCardEntrance {
-      0% { opacity: 0; transform: translateY(20px) scale(0.96); }
-      100% { opacity: 1; transform: translateY(0) scale(1); }
+      0% { opacity: 0; transform: translateY(22px) scale(0.95); filter: blur(8px); }
+      100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
     }
 
     /* Pill Badge */
     .demo-intro-pill {
+      position: relative;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 16px;
+      padding: 6px 15px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      color: #ffffff;
-      font-size: 11px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 10.5px;
       font-weight: 600;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .demo-pulse-dot {
@@ -3391,84 +3430,112 @@
       height: 6px;
       border-radius: 50%;
       background: #ffffff;
-      box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
-      animation: demoPulseDot 2s infinite;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.9);
+      animation: demoPulseDot 2.2s ease-in-out infinite;
     }
 
     @keyframes demoPulseDot {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.75); }
+      50% { opacity: 0.35; transform: scale(0.75); }
     }
 
     /* Titles */
     .demo-intro-title {
-      font-size: 26px;
+      position: relative;
+      font-size: 31px;
       font-weight: 700;
-      letter-spacing: -0.02em;
-      color: #ffffff;
-      margin: 0 0 4px 0;
-      line-height: 1.15;
+      letter-spacing: -0.03em;
+      background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.78) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin: 0 0 6px 0;
+      line-height: 1.12;
     }
 
     .demo-intro-title-sub {
-      font-size: 12px;
+      position: relative;
+      font-size: 11.5px;
       font-weight: 500;
-      letter-spacing: 1.5px;
-      color: rgba(255, 255, 255, 0.65);
-      margin-bottom: 24px;
+      letter-spacing: 2.4px;
+      color: rgba(255, 255, 255, 0.56);
+      margin-bottom: 14px;
       display: block;
       text-transform: uppercase;
     }
 
+    .demo-intro-desc {
+      position: relative;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.64);
+      max-width: 330px;
+      margin: 0 0 28px 0;
+    }
+
     /* Action Button & Timer */
     .demo-intro-actions {
+      position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
       width: 100%;
     }
 
     .demo-start-btn {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      color: #ffffff;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(236, 240, 248, 0.9) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      color: #0b0d14;
       font-size: 13.5px;
       font-weight: 600;
-      padding: 12px 28px;
+      letter-spacing: -0.01em;
+      padding: 13px 30px;
       border-radius: 999px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-      transition: all 0.2s ease;
+      gap: 9px;
+      box-shadow:
+        0 10px 30px -6px rgba(255, 255, 255, 0.25),
+        0 4px 14px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background 0.25s ease;
       outline: none;
     }
 
+    .demo-start-btn svg {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
     .demo-start-btn:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
-      background: rgba(255, 255, 255, 0.15);
-      border-color: rgba(255, 255, 255, 0.35);
+      transform: translateY(-2px);
+      box-shadow:
+        0 16px 38px -6px rgba(255, 255, 255, 0.34),
+        0 6px 20px rgba(0, 0, 0, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+      background: #ffffff;
+    }
+
+    .demo-start-btn:hover svg {
+      transform: translateX(3px);
     }
 
     .demo-start-btn:active {
-      transform: translateY(0) scale(0.99);
+      transform: translateY(0) scale(0.985);
     }
 
     .demo-auto-timer {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
       width: 100%;
     }
 
     .demo-timer-progress-track {
-      width: 220px;
-      height: 3px;
-      background: rgba(255, 255, 255, 0.12);
+      width: 210px;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.1);
       border-radius: 999px;
       overflow: hidden;
     }
@@ -3476,27 +3543,39 @@
     .demo-timer-progress-fill {
       height: 100%;
       width: 0%;
-      background: #ffffff;
-      box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.45), #ffffff);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.75);
       transition: width 0.1s linear;
     }
 
     .demo-timer-caption {
       font-size: 11.5px;
-      color: rgba(255, 255, 255, 0.6);
+      color: rgba(255, 255, 255, 0.52);
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
+    .demo-timer-caption strong {
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 600;
+    }
+
     .demo-timer-caption button {
       background: none;
       border: none;
-      color: #ffffff;
+      color: rgba(255, 255, 255, 0.82);
       cursor: pointer;
       font-size: 11.5px;
+      font-weight: 500;
       text-decoration: underline;
+      text-underline-offset: 3px;
       padding: 0;
+      transition: color 0.2s ease;
+    }
+
+    .demo-timer-caption button:hover {
+      color: #ffffff;
     }
 
     /* Stagger Animation for Platform Interface */
@@ -3579,8 +3658,9 @@
   </div>
   <div id="bg-overlay"></div>
 
-  <!-- DEMO INTRO SCREEN (APPLE LIQUID GLASS & PURE MINIMALIST) -->
+  <!-- DEMO INTRO SCREEN (APPLE LIQUID GLASS & SOFT ELEGANCE) -->
   <div id="demoIntroOverlay" class="demo-intro-overlay">
+    <div class="demo-intro-glow" aria-hidden="true"></div>
     <div class="demo-intro-card">
       <div class="demo-intro-pill">
         <span class="demo-pulse-dot"></span>
@@ -3589,6 +3669,7 @@
 
       <h1 class="demo-intro-title">Google Antigravity</h1>
       <span class="demo-intro-title-sub">Theme Studio &amp; Font Center</span>
+      <p class="demo-intro-desc">31 temas de elite, 13 fontes com ligaduras e preview interativo em tempo real.</p>
 
       <!-- Action Button & Countdown -->
       <div class="demo-intro-actions">
