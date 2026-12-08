@@ -1,62 +1,62 @@
 {
   "js/ogl.js": {
-    "mtime": 1794411582.5239244,
-    "seen": 1794412365.515748,
+    "mtime": 1796754876.572054,
+    "seen": 1796755150.995549,
     "ast_hash": "270c0013e50daf1ee9ea55749051e2f5",
     "semantic_hash": ""
   },
   "js/webgl-backgrounds.js": {
-    "mtime": 1794497160.755501,
-    "seen": 1794497229.125344,
+    "mtime": 1796754876.57245,
+    "seen": 1796755150.9955509,
     "ast_hash": "c7bfc10dd179151f4f37c6c684d8f319",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1794415903.8259501,
-    "seen": 1794415910.842638,
+    "mtime": 1796754876.5599134,
+    "seen": 1796755150.995553,
     "ast_hash": "d64a1c8d3e3feb78e4d5290899ed073b",
     "semantic_hash": ""
   },
   "docs/AGENT_GUIDE.md": {
-    "mtime": 1794411582.5292695,
-    "seen": 1794412365.515754,
+    "mtime": 1796754876.560165,
+    "seen": 1796755150.995554,
     "ast_hash": "8dc3a537e05d47a06f81f0bcc3073244",
     "semantic_hash": ""
   },
   "docs/AGENT_SELECTOR_RESTORATION.md": {
-    "mtime": 1794411582.5303178,
-    "seen": 1794412365.515754,
+    "mtime": 1796754876.5603523,
+    "seen": 1796755150.9955552,
     "ast_hash": "36e0a8b3d3f5015e92938920cc463c52",
     "semantic_hash": ""
   },
   "docs/API_REFERENCE.md": {
-    "mtime": 1794411582.5307927,
-    "seen": 1794412365.515755,
+    "mtime": 1796754876.5606246,
+    "seen": 1796755150.995556,
     "ast_hash": "e2a2ee50f12209fd14685d3d8f5be888",
     "semantic_hash": ""
   },
   "docs/ARCHITECTURE.md": {
-    "mtime": 1794411582.5298066,
-    "seen": 1794412365.5157561,
+    "mtime": 1796754876.5608962,
+    "seen": 1796755150.995556,
     "ast_hash": "10a494f24d3a027c116d66c0a35bc914",
     "semantic_hash": ""
   },
   "docs/SHELL_UTILITIES.md": {
-    "mtime": 1794411582.531293,
-    "seen": 1794412365.515757,
+    "mtime": 1796754876.5610976,
+    "seen": 1796755150.995557,
     "ast_hash": "bb048ca07ed7b182b61772bbd250f505",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1795981714.986091,
-    "seen": 1795981793.22452,
-    "ast_hash": "127893d4fdbdcf9115bd151976db509e",
+    "mtime": 1796768785.61415,
+    "seen": 1796768800.798839,
+    "ast_hash": "3d42900321997309aa00f4d68bd6cb0f",
     "semantic_hash": ""
   },
   "theme_changer_app.html": {
-    "mtime": 1795981721.823075,
-    "seen": 1795981793.224521,
-    "ast_hash": "127893d4fdbdcf9115bd151976db509e",
+    "mtime": 1796768799.723803,
+    "seen": 1796768800.79884,
+    "ast_hash": "3d42900321997309aa00f4d68bd6cb0f",
     "semantic_hash": ""
   }
 }
