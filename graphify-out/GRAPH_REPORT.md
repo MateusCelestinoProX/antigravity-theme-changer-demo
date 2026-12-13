@@ -1,7 +1,7 @@
-# Graph Report - antigravity-theme-changer-demo  (2026-11-12)
+# Graph Report - antigravity-theme-changer-demo  (2026-12-13)
 
 ## Corpus Check
-- 8 files · ~83,167 words
+- 8 files · ~84,005 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `121320c4`
+- Built from commit: `1e070f35`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -131,7 +131,7 @@ Nodes (14): 1. Contexto do Problema, 2.1 Estrutura do Frontend, 2.2 Análise do 
 
 ### Community 13 - "✨ Destaques da Experiência Demonstrativa"
 Cohesion: 0.14
-Nodes (13): 1. 🎬 Tela Base & Animação Coreografada de Entrada, 2. 🎨 Catálogo Completo de 31 Temas de Elite, 3. 🔤 13 Fontes de Código com Ligaduras Nativas, 4. 🔮 Motor de Shaders Procedurais WebGL (OGL.js), 5. ⚡ Agendador, Agentes & Hub MCP com Dados Mock Sanitizados, 🏛️ Arquitetura e Engenharia, 👨‍💻 Autoria & Portfólio, 📌 Aviso Oficial de Demonstração (Frontend-Only) (+5 more)
+Nodes (13): 1. 🎬 Tela Base & Animação Coreografada de Entrada, 2. 🎨 Catálogo Completo de 45 Temas de Elite, 3. 🔤 13 Fontes de Código com Ligaduras Nativas, 4. 🔮 Motor de Shaders Procedurais WebGL (OGL.js), 5. ⚡ Agendador, Agentes & Hub MCP com Dados Mock Sanitizados, 🏛️ Arquitetura e Engenharia, 👨‍💻 Autoria & Portfólio, 📌 Aviso Oficial de Demonstração (Frontend-Only) (+5 more)
 
 ### Community 14 - "render"
 Cohesion: 0.20
@@ -182,7 +182,7 @@ Cohesion: 0.67
 Nodes (3): rotate(), tr(), wr()
 
 ## Knowledge Gaps
-- **95 isolated node(s):** `OPTIMIZED_DPR`, `📌 Aviso Oficial de Demonstração (Frontend-Only)`, `1. 🎬 Tela Base & Animação Coreografada de Entrada`, `2. 🎨 Catálogo Completo de 31 Temas de Elite`, `3. 🔤 13 Fontes de Código com Ligaduras Nativas` (+90 more)
+- **95 isolated node(s):** `OPTIMIZED_DPR`, `📌 Aviso Oficial de Demonstração (Frontend-Only)`, `1. 🎬 Tela Base & Animação Coreografada de Entrada`, `2. 🎨 Catálogo Completo de 45 Temas de Elite`, `3. 🔤 13 Fontes de Código com Ligaduras Nativas` (+90 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 136 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
