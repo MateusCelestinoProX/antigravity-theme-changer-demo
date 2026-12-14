@@ -1,7 +1,7 @@
-# Graph Report - antigravity-theme-changer-demo  (2026-12-13)
+# Graph Report - antigravity-theme-changer-demo  (2026-12-14)
 
 ## Corpus Check
-- 8 files · ~84,005 words
+- 8 files · ~84,684 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1e070f35`
+- Built from commit: `ac879c95`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

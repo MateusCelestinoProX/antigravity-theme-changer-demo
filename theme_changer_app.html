@@ -8602,10 +8602,26 @@
     // =========================================================
     // MCP OS & XXX-OS WEBGL BACKGROUNDS & LIQUID GLASS ENGINE
     // =========================================================
-    let currentBgPreset = localStorage.getItem('antigravity_bg_preset') || 'strands';
+    const savedBgPreset = localStorage.getItem('antigravity_bg_preset');
+    let currentBgPreset = savedBgPreset || '';
     let currentBgSpeed = parseFloat(localStorage.getItem('antigravity_bg_speed') || '1.0');
     let bgAutoCycle = localStorage.getItem('antigravity_bg_autocycle') !== 'false';
     let bgAutoCycleTimer = null;
+    let bgCycleQueue = [];
+    let bgCycleIndex = 0;
+
+    function shuffleBgIds(ids, avoidFirst) {
+      const arr = [...ids];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      if (avoidFirst && arr.length > 1 && arr[0] === avoidFirst) {
+        const swapIdx = 1 + Math.floor(Math.random() * (arr.length - 1));
+        [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+      }
+      return arr;
+    }
 
     function getCycleableBgPresets() {
       const presets = window.ANTIGRAVITY_BG_PRESETS || [
@@ -8618,6 +8634,16 @@
       return presets.filter(p => p.id !== 'none');
     }
 
+    function ensureBgCycleQueue(forceReset = false) {
+      const ids = getCycleableBgPresets().map(p => p.id);
+      if (!ids.length) return [];
+      if (forceReset || !bgCycleQueue.length) {
+        bgCycleQueue = shuffleBgIds(ids, currentBgPreset || undefined);
+        bgCycleIndex = 0;
+      }
+      return bgCycleQueue;
+    }
+
     function stopBgAutoCycle() {
       if (bgAutoCycleTimer) {
         clearInterval(bgAutoCycleTimer);
@@ -8628,13 +8654,17 @@
     function startBgAutoCycle() {
       stopBgAutoCycle();
       if (!bgAutoCycle) return;
+      ensureBgCycleQueue(false);
       bgAutoCycleTimer = setInterval(() => {
         if (document.hidden) return;
-        const presets = getCycleableBgPresets();
-        if (!presets.length) return;
-        const idx = presets.findIndex(p => p.id === currentBgPreset);
-        const nextPreset = presets[(idx + 1) % presets.length];
-        currentBgPreset = nextPreset.id;
+        const ids = getCycleableBgPresets().map(p => p.id);
+        if (!ids.length) return;
+        bgCycleIndex += 1;
+        if (bgCycleIndex >= bgCycleQueue.length) {
+          bgCycleQueue = shuffleBgIds(ids, currentBgPreset);
+          bgCycleIndex = 0;
+        }
+        currentBgPreset = bgCycleQueue[bgCycleIndex];
         applyBackgroundPreset(currentBgPreset, false);
         renderBackgroundGrid();
       }, 3000);
@@ -8645,6 +8675,18 @@
       const speedLabel = document.getElementById('bgSpeedLabel');
       if (speedSlider) speedSlider.value = currentBgSpeed;
       if (speedLabel) speedLabel.textContent = currentBgSpeed.toFixed(1) + 'x';
+
+      ensureBgCycleQueue(true);
+      if (!currentBgPreset || (bgAutoCycle && !savedBgPreset)) {
+        currentBgPreset = bgCycleQueue[0] || 'softaurora';
+      } else if (currentBgPreset !== 'none') {
+        const idx = bgCycleQueue.indexOf(currentBgPreset);
+        if (idx > 0) {
+          bgCycleQueue.splice(idx, 1);
+          bgCycleQueue.unshift(currentBgPreset);
+        }
+        bgCycleIndex = 0;
+      }
 
       renderBackgroundGrid();
       applyBackgroundPreset(currentBgPreset, false);
