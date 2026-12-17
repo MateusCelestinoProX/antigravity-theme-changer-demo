@@ -1,0 +1,62 @@
+{
+  "js/ogl.js": {
+    "mtime": 1796754876.572054,
+    "seen": 1796755150.995549,
+    "ast_hash": "270c0013e50daf1ee9ea55749051e2f5",
+    "semantic_hash": ""
+  },
+  "js/webgl-backgrounds.js": {
+    "mtime": 1797257532.7102778,
+    "seen": 1797257540.6870909,
+    "ast_hash": "b30cf79030b1acef3c5fccaacb3de653",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797181664.2564933,
+    "seen": 1797181680.511148,
+    "ast_hash": "cb22a68eb0009931c5aab2e933ea93f9",
+    "semantic_hash": ""
+  },
+  "docs/AGENT_GUIDE.md": {
+    "mtime": 1797181664.328466,
+    "seen": 1797181680.511152,
+    "ast_hash": "9384f7309605d8c9adf4c2ae8fc28b74",
+    "semantic_hash": ""
+  },
+  "docs/AGENT_SELECTOR_RESTORATION.md": {
+    "mtime": 1796754876.5603523,
+    "seen": 1796755150.9955552,
+    "ast_hash": "36e0a8b3d3f5015e92938920cc463c52",
+    "semantic_hash": ""
+  },
+  "docs/API_REFERENCE.md": {
+    "mtime": 1797181664.3945656,
+    "seen": 1797181680.5111601,
+    "ast_hash": "2eab10a3b02e729420c4808265c9c8cd",
+    "semantic_hash": ""
+  },
+  "docs/ARCHITECTURE.md": {
+    "mtime": 1796754876.5608962,
+    "seen": 1796755150.995556,
+    "ast_hash": "10a494f24d3a027c116d66c0a35bc914",
+    "semantic_hash": ""
+  },
+  "docs/SHELL_UTILITIES.md": {
+    "mtime": 1796754876.5610976,
+    "seen": 1796755150.995557,
+    "ast_hash": "bb048ca07ed7b182b61772bbd250f505",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1797257532.916438,
+    "seen": 1797257540.6871119,
+    "ast_hash": "2174f2807afd7b65063207f8fdaa4767",
+    "semantic_hash": ""
+  },
+  "theme_changer_app.html": {
+    "mtime": 1797257537.0728471,
+    "seen": 1797257540.687115,
+    "ast_hash": "2174f2807afd7b65063207f8fdaa4767",
+    "semantic_hash": ""
+  }
+}

@@ -152,6 +152,7 @@
     }
 
     #bg-webgl-container {
+      contain: strict;
       position: absolute;
       inset: 0;
       width: 100%;
@@ -3366,8 +3367,8 @@
       align-items: center;
       padding: 20px;
       background: radial-gradient(circle at 50% 45%, rgba(8, 10, 18, 0.28) 0%, rgba(4, 5, 10, 0.58) 100%);
-      backdrop-filter: blur(28px) saturate(165%) brightness(0.82);
-      -webkit-backdrop-filter: blur(28px) saturate(165%) brightness(0.82);
+      backdrop-filter: blur(20px) saturate(165%) brightness(0.82);
+      -webkit-backdrop-filter: blur(20px) saturate(165%) brightness(0.82);
       transition:
         opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
         transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
@@ -3391,8 +3392,8 @@
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.18);
       box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-      backdrop-filter: blur(28px) saturate(180%);
-      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -4662,6 +4663,7 @@
         if (this.progressInterval) clearInterval(this.progressInterval);
         let currentPct = 0;
         this.progressInterval = setInterval(() => {
+          if (document.hidden) return;
           currentPct += Math.floor(Math.random() * 14) + 11;
           if (currentPct > 100) currentPct = 100;
 

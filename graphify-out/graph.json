@@ -4,18 +4,6 @@
   "graph": {},
   "nodes": [
     {
-      "id": "js_ogl_add",
-      "label": "add()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "add()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
       "id": "js_ogl_ce",
       "label": "ce()",
       "_callable": true,
@@ -40,38 +28,14 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_computeboundingbox",
-      "label": "computeBoundingBox()",
+      "id": "js_ogl_computefrenetframes",
+      "label": "computeFrenetFrames()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "computeboundingbox()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_computeboundingsphere",
-      "label": "computeBoundingSphere()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "computeboundingsphere()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_constructor_v",
-      "label": "v()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "v()",
+      "norm_label": "computefrenetframes()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -88,6 +52,30 @@
       "source_location": "L2"
     },
     {
+      "id": "js_ogl_cross",
+      "label": "cross()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "cross()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_ct",
+      "label": "Ct()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "ct()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
       "id": "js_ogl_de",
       "label": "de()",
       "_callable": true,
@@ -98,6 +86,18 @@
       "norm_label": "de()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_dot",
+      "label": "dot()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "dot()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "js_ogl_dr",
@@ -112,28 +112,28 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_equals",
-      "label": "equals()",
+      "id": "js_ogl_dt",
+      "label": "Dt()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "equals()",
+      "norm_label": "dt()",
       "source_file": "js/ogl.js",
-      "source_location": "L2"
+      "source_location": "L8"
     },
     {
-      "id": "js_ogl_fi",
-      "label": "Fi()",
+      "id": "js_ogl_findsegmentindexatlength",
+      "label": "findSegmentIndexAtLength()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "fi()",
+      "norm_label": "findsegmentindexatlength()",
       "source_file": "js/ogl.js",
-      "source_location": "L2"
+      "source_location": "L8"
     },
     {
       "id": "js_ogl_fr",
@@ -172,6 +172,30 @@
       "source_location": "L8"
     },
     {
+      "id": "js_ogl_ge",
+      "label": "ge()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "ge()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_getbarycoord",
+      "label": "getBarycoord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "getbarycoord()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "js_ogl_getcatmullrompoints",
       "label": "_getCatmullRomPoints()",
       "_callable": true,
@@ -196,14 +220,50 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_getmaxscaleonaxis",
-      "label": "getMaxScaleOnAxis()",
+      "id": "js_ogl_getderivativeat",
+      "label": "getDerivativeAt()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "getmaxscaleonaxis()",
+      "norm_label": "getderivativeat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_getlength",
+      "label": "getLength()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "getlength()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_getpointat",
+      "label": "getPointAt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "getpointat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_getpointatlength",
+      "label": "getPointAtLength()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "getpointatlength()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -220,18 +280,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_getposition",
-      "label": "getPosition()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "getposition()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
       "id": "js_ogl_getquadraticbezierpoints",
       "label": "_getQuadraticBezierPoints()",
       "_callable": true,
@@ -240,6 +288,54 @@
       "community_name": "copy",
       "file_type": "code",
       "norm_label": "_getquadraticbezierpoints()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_gettangentat",
+      "label": "getTangentAt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "gettangentat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_gettangentatlength",
+      "label": "getTangentAtLength()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "gettangentatlength()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_gettiltat",
+      "label": "getTiltAt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "gettiltat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_gettiltatlength",
+      "label": "getTiltAtLength()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "gettiltatlength()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -256,170 +352,26 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_hr",
-      "label": "hr()",
+      "id": "js_ogl_intersectplane",
+      "label": "intersectPlane()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "hr()",
+      "norm_label": "intersectplane()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_ht",
-      "label": "Ht()",
+      "id": "js_ogl_intersecttriangle",
+      "label": "intersectTriangle()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "ht()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_ir",
-      "label": "ir()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "ir()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is",
-      "label": "Is()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "is()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_c",
-      "label": "C()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "c()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_ds",
-      "label": "ds()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "ds()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_f",
-      "label": "F()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "f()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_j",
-      "label": "J()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "j()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_n",
-      "label": "N()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "n()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_nt",
-      "label": "nt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "nt()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_ps",
-      "label": "ps()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "ps()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_q",
-      "label": "Q()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "q()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_us",
-      "label": "us()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "us()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_is_w",
-      "label": "W()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "w()",
+      "norm_label": "intersecttriangle()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -448,40 +400,16 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_ks_w_l",
-      "label": "L()",
+      "id": "js_ogl_lerp",
+      "label": "lerp()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "l()",
+      "norm_label": "lerp()",
       "source_file": "js/ogl.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "js_ogl_le",
-      "label": "le()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "le()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_lookat",
-      "label": "lookAt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "lookat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
+      "source_location": "L2"
     },
     {
       "id": "js_ogl_lt",
@@ -504,42 +432,6 @@
       "community_name": "copy",
       "file_type": "code",
       "norm_label": "nt()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_orthographic",
-      "label": "orthographic()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "orthographic()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_pe",
-      "label": "pe()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "pe()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_perspective",
-      "label": "perspective()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "perspective()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -592,14 +484,50 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_updateprojectionmatrix",
-      "label": "updateProjectionMatrix()",
+      "id": "js_ogl_t",
+      "label": "$t()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "updateprojectionmatrix()",
+      "norm_label": "$t()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_te",
+      "label": "Te()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "te()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ts",
+      "label": "ts()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "ts()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_updatelength",
+      "label": "updateLength()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "updatelength()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -616,16 +544,28 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_yn",
-      "label": "yn()",
+      "id": "js_ogl_ze",
+      "label": "ze()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
       "community_name": "copy",
       "file_type": "code",
-      "norm_label": "yn()",
+      "norm_label": "ze()",
       "source_file": "js/ogl.js",
-      "source_location": "L193"
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_zt",
+      "label": "Zt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "copy",
+      "file_type": "code",
+      "norm_label": "zt()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "js_ogl",
@@ -676,30 +616,6 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_ar",
-      "label": "ar()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "ar()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_bi",
-      "label": "Bi()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "bi()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_clearcache",
       "label": "clearCache()",
       "_callable": true,
@@ -712,18 +628,6 @@
       "source_location": "L193"
     },
     {
-      "id": "js_ogl_cr",
-      "label": "cr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "cr()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_decodegeometry",
       "label": "decodeGeometry()",
       "_callable": true,
@@ -734,18 +638,6 @@
       "norm_label": "decodegeometry()",
       "source_file": "js/ogl.js",
       "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_fromaxisangle",
-      "label": "fromAxisAngle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "fromaxisangle()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
     },
     {
       "id": "js_ogl_frombasis",
@@ -780,42 +672,6 @@
       "community_name": "ogl.js",
       "file_type": "code",
       "norm_label": "frommatrix3()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_frommatrix4",
-      "label": "fromMatrix4()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "frommatrix4()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_fromperspective",
-      "label": "fromPerspective()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "fromperspective()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_fromrotationmatrix",
-      "label": "fromRotationMatrix()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "fromrotationmatrix()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -856,18 +712,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_ii",
-      "label": "Ii()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "ii()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_moveto",
       "label": "moveTo()",
       "_callable": true,
@@ -876,30 +720,6 @@
       "community_name": "ogl.js",
       "file_type": "code",
       "norm_label": "moveto()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_negate",
-      "label": "negate()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "negate()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_oi",
-      "label": "Oi()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "oi()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -924,18 +744,6 @@
       "community_name": "ogl.js",
       "file_type": "code",
       "norm_label": "onmessage()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_parsedesc",
-      "label": "parseDesc()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "parsedesc()",
       "source_file": "js/ogl.js",
       "source_location": "L193"
     },
@@ -976,18 +784,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_rotatex",
-      "label": "rotateX()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "rotatex()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_rotatey",
       "label": "rotateY()",
       "_callable": true,
@@ -996,18 +792,6 @@
       "community_name": "ogl.js",
       "file_type": "code",
       "norm_label": "rotatey()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_rotatez",
-      "label": "rotateZ()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "rotatez()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -1084,30 +868,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_setshaders",
-      "label": "setShaders()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "setshaders()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_si",
-      "label": "Si()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "si()",
-      "source_file": "js/ogl.js",
-      "source_location": "L6"
-    },
-    {
       "id": "js_ogl_smoothlerp",
       "label": "smoothLerp()",
       "_callable": true,
@@ -1156,30 +916,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_unpackglb",
-      "label": "unpackGLB()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "unpackglb()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_ur",
-      "label": "ur()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "ur()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_w",
       "label": "w()",
       "_callable": true,
@@ -1190,18 +926,6 @@
       "norm_label": "w()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_yi",
-      "label": "yi()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "ogl.js",
-      "file_type": "code",
-      "norm_label": "yi()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
     },
     {
       "id": "js_ogl_z",
@@ -1216,326 +940,50 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_computefrenetframes",
-      "label": "computeFrenetFrames()",
+      "id": "js_ogl_ar",
+      "label": "ar()",
       "_callable": true,
       "_origin": "ast",
       "community": 11,
-      "community_name": "computeFrenetFrames",
+      "community_name": "ar",
       "file_type": "code",
-      "norm_label": "computefrenetframes()",
+      "norm_label": "ar()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_ct",
-      "label": "Ct()",
+      "id": "js_ogl_fromperspective",
+      "label": "fromPerspective()",
       "_callable": true,
       "_origin": "ast",
       "community": 11,
-      "community_name": "computeFrenetFrames",
+      "community_name": "ar",
       "file_type": "code",
-      "norm_label": "ct()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_findsegmentindexatlength",
-      "label": "findSegmentIndexAtLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "findsegmentindexatlength()",
+      "norm_label": "fromperspective()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_getderivativeat",
-      "label": "getDerivativeAt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "getderivativeat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_getlength",
-      "label": "getLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "getlength()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_getpointat",
-      "label": "getPointAt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "getpointat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_getpointatlength",
-      "label": "getPointAtLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "getpointatlength()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_gettangentat",
-      "label": "getTangentAt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "gettangentat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_gettangentatlength",
-      "label": "getTangentAtLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "gettangentatlength()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_gettiltat",
-      "label": "getTiltAt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "gettiltat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_gettiltatlength",
-      "label": "getTiltAtLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "gettiltatlength()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_lerp",
-      "label": "lerp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "lerp()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_te",
-      "label": "Te()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "te()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_ts",
-      "label": "ts()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "ts()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_updatelength",
-      "label": "updateLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "updatelength()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_ze",
-      "label": "ze()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "computeFrenetFrames",
-      "file_type": "code",
-      "norm_label": "ze()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_bindframebuffer",
-      "label": "bindFramebuffer()",
+      "id": "js_ogl_bi",
+      "label": "Bi()",
       "_callable": true,
       "_origin": "ast",
       "community": 14,
-      "community_name": "render",
+      "community_name": "Bi",
       "file_type": "code",
-      "norm_label": "bindframebuffer()",
+      "norm_label": "bi()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_enable",
-      "label": "enable()",
+      "id": "js_ogl_rotatez",
+      "label": "rotateZ()",
       "_callable": true,
       "_origin": "ast",
       "community": 14,
-      "community_name": "render",
+      "community_name": "Bi",
       "file_type": "code",
-      "norm_label": "enable()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_getrenderlist",
-      "label": "getRenderList()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "getrenderlist()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_render",
-      "label": "render()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "render()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_setdepthmask",
-      "label": "setDepthMask()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "setdepthmask()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_setstencilmask",
-      "label": "setStencilMask()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "setstencilmask()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_setviewport",
-      "label": "setViewport()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "setviewport()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_traverse",
-      "label": "traverse()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "traverse()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_updatefrustum",
-      "label": "updateFrustum()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "updatefrustum()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_updatematrix",
-      "label": "updateMatrix()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "updatematrix()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_updatematrixworld",
-      "label": "updateMatrixWorld()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "render",
-      "file_type": "code",
-      "norm_label": "updatematrixworld()",
+      "norm_label": "rotatez()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -1560,6 +1008,30 @@
       "community_name": "applyState",
       "file_type": "code",
       "norm_label": "disable()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_jt",
+      "label": "Jt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "applyState",
+      "file_type": "code",
+      "norm_label": "jt()",
+      "source_file": "js/ogl.js",
+      "source_location": "L6"
+    },
+    {
+      "id": "js_ogl_ms",
+      "label": "Ms()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "applyState",
+      "file_type": "code",
+      "norm_label": "ms()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -1660,12 +1132,36 @@
       "source_location": "L6"
     },
     {
+      "id": "js_ogl_ws",
+      "label": "ws()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "applyState",
+      "file_type": "code",
+      "norm_label": "ws()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ys",
+      "label": "ys()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "applyState",
+      "file_type": "code",
+      "norm_label": "ys()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "js_ogl_decompose",
       "label": "decompose()",
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "distance",
+      "community_name": "rr",
       "file_type": "code",
       "norm_label": "decompose()",
       "source_file": "js/ogl.js",
@@ -1677,57 +1173,9 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "distance",
+      "community_name": "rr",
       "file_type": "code",
       "norm_label": "determinant()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_distance",
-      "label": "distance()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "distance",
-      "file_type": "code",
-      "norm_label": "distance()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_gi",
-      "label": "gi()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "distance",
-      "file_type": "code",
-      "norm_label": "gi()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_len",
-      "label": "len()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "distance",
-      "file_type": "code",
-      "norm_label": "len()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_me",
-      "label": "me()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "distance",
-      "file_type": "code",
-      "norm_label": "me()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -1737,23 +1185,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "distance",
+      "community_name": "rr",
       "file_type": "code",
       "norm_label": "ne()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_ot",
-      "label": "ot()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "distance",
-      "file_type": "code",
-      "norm_label": "ot()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
     },
     {
       "id": "js_ogl_rr",
@@ -1761,7 +1197,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "distance",
+      "community_name": "rr",
       "file_type": "code",
       "norm_label": "rr()",
       "source_file": "js/ogl.js",
@@ -1876,52 +1312,28 @@
       "source_location": "L193"
     },
     {
-      "id": "js_ogl_castmouse",
-      "label": "castMouse()",
+      "id": "js_ogl_bindattributes",
+      "label": "bindAttributes()",
       "_callable": true,
       "_origin": "ast",
       "community": 19,
-      "community_name": "castMouse",
+      "community_name": "createVAO",
       "file_type": "code",
-      "norm_label": "castmouse()",
+      "norm_label": "bindattributes()",
       "source_file": "js/ogl.js",
-      "source_location": "L8"
+      "source_location": "L2"
     },
     {
-      "id": "js_ogl_er",
-      "label": "er()",
+      "id": "js_ogl_createvao",
+      "label": "createVAO()",
       "_callable": true,
       "_origin": "ast",
       "community": 19,
-      "community_name": "castMouse",
+      "community_name": "createVAO",
       "file_type": "code",
-      "norm_label": "er()",
+      "norm_label": "createvao()",
       "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_gettranslation",
-      "label": "getTranslation()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "castMouse",
-      "file_type": "code",
-      "norm_label": "gettranslation()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_unproject",
-      "label": "unproject()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "castMouse",
-      "file_type": "code",
-      "norm_label": "unproject()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
+      "source_location": "L2"
     },
     {
       "id": "js_ogl_activetexture",
@@ -2308,6 +1720,18 @@
       "source_location": "L193"
     },
     {
+      "id": "js_ogl_parsedesc",
+      "label": "parseDesc()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "constructor",
+      "file_type": "code",
+      "norm_label": "parsedesc()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
       "id": "js_ogl_pi",
       "label": "pi()",
       "_callable": true,
@@ -2428,6 +1852,18 @@
       "source_location": "L8"
     },
     {
+      "id": "js_ogl_unpackglb",
+      "label": "unpackGLB()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "constructor",
+      "file_type": "code",
+      "norm_label": "unpackglb()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
       "id": "js_ogl_update",
       "label": "update()",
       "_callable": true,
@@ -2476,52 +1912,76 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_jt",
-      "label": "Jt()",
+      "id": "js_ogl_yn",
+      "label": "yn()",
       "_callable": true,
       "_origin": "ast",
-      "community": 20,
-      "community_name": "Jt",
+      "community": 2,
+      "community_name": "constructor",
       "file_type": "code",
-      "norm_label": "jt()",
+      "norm_label": "yn()",
       "source_file": "js/ogl.js",
-      "source_location": "L6"
+      "source_location": "L193"
     },
     {
-      "id": "js_ogl_ms",
-      "label": "Ms()",
+      "id": "js_ogl_cr",
+      "label": "cr()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
-      "community_name": "Jt",
+      "community_name": "cr",
       "file_type": "code",
-      "norm_label": "ms()",
+      "norm_label": "cr()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_ws",
-      "label": "ws()",
+      "id": "js_ogl_fromrotationmatrix",
+      "label": "fromRotationMatrix()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
-      "community_name": "Jt",
+      "community_name": "cr",
       "file_type": "code",
-      "norm_label": "ws()",
+      "norm_label": "fromrotationmatrix()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_ys",
-      "label": "ys()",
+      "id": "js_ogl_computeboundingbox",
+      "label": "computeBoundingBox()",
       "_callable": true,
       "_origin": "ast",
-      "community": 20,
-      "community_name": "Jt",
+      "community": 21,
+      "community_name": "computeBoundingBox",
       "file_type": "code",
-      "norm_label": "ys()",
+      "norm_label": "computeboundingbox()",
       "source_file": "js/ogl.js",
-      "source_location": "L8"
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_computeboundingsphere",
+      "label": "computeBoundingSphere()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "computeBoundingBox",
+      "file_type": "code",
+      "norm_label": "computeboundingsphere()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_getposition",
+      "label": "getPosition()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "computeBoundingBox",
+      "file_type": "code",
+      "norm_label": "getposition()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "js_ogl_kt",
@@ -2529,7 +1989,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "squaredDistance",
+      "community_name": "computeBoundingBox",
       "file_type": "code",
       "norm_label": "kt()",
       "source_file": "js/ogl.js",
@@ -2541,7 +2001,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "squaredDistance",
+      "community_name": "computeBoundingBox",
       "file_type": "code",
       "norm_label": "squareddistance()",
       "source_file": "js/ogl.js",
@@ -2553,7 +2013,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "squaredDistance",
+      "community_name": "computeBoundingBox",
       "file_type": "code",
       "norm_label": "squaredlen()",
       "source_file": "js/ogl.js",
@@ -2565,7 +2025,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "squaredDistance",
+      "community_name": "computeBoundingBox",
       "file_type": "code",
       "norm_label": "xi()",
       "source_file": "js/ogl.js",
@@ -2644,12 +2104,48 @@
       "source_location": "L8"
     },
     {
+      "id": "js_ogl_addchild",
+      "label": "addChild()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "addchild()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_addfrustumcull",
+      "label": "addFrustumCull()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "addfrustumcull()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
+      "id": "js_ogl_createtexture",
+      "label": "createTexture()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "createtexture()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
       "id": "js_ogl_gr",
       "label": "gr()",
       "_callable": true,
       "_origin": "ast",
       "community": 24,
-      "community_name": "identity",
+      "community_name": "addFrustumCull",
       "file_type": "code",
       "norm_label": "gr()",
       "source_file": "js/ogl.js",
@@ -2661,7 +2157,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 24,
-      "community_name": "identity",
+      "community_name": "addFrustumCull",
       "file_type": "code",
       "norm_label": "identity()",
       "source_file": "js/ogl.js",
@@ -2673,11 +2169,107 @@
       "_callable": true,
       "_origin": "ast",
       "community": 24,
-      "community_name": "identity",
+      "community_name": "addFrustumCull",
       "file_type": "code",
       "norm_label": "ni()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_onbeforerender",
+      "label": "onBeforeRender()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "onbeforerender()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_parsenodes",
+      "label": "parseNodes()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "parsenodes()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
+      "id": "js_ogl_parsetextures",
+      "label": "parseTextures()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "parsetextures()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
+      "id": "js_ogl_removechild",
+      "label": "removeChild()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "removechild()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_removefrustumcull",
+      "label": "removeFrustumCull()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "removefrustumcull()",
+      "source_file": "js/ogl.js",
+      "source_location": "L193"
+    },
+    {
+      "id": "js_ogl_setparent",
+      "label": "setParent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "setparent()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_toarray",
+      "label": "toArray()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "toarray()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_updategeometry",
+      "label": "updateGeometry()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "addFrustumCull",
+      "file_type": "code",
+      "norm_label": "updategeometry()",
+      "source_file": "js/ogl.js",
+      "source_location": "L111"
     },
     {
       "id": "js_ogl_rotate",
@@ -2860,6 +2452,198 @@
       "source_location": "L8"
     },
     {
+      "id": "js_ogl_equals",
+      "label": "equals()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "equals",
+      "file_type": "code",
+      "norm_label": "equals()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_fi",
+      "label": "Fi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "equals",
+      "file_type": "code",
+      "norm_label": "fi()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_fromaxisangle",
+      "label": "fromAxisAngle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "fromAxisAngle",
+      "file_type": "code",
+      "norm_label": "fromaxisangle()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ii",
+      "label": "Ii()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "fromAxisAngle",
+      "file_type": "code",
+      "norm_label": "ii()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_frommatrix4",
+      "label": "fromMatrix4()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "fromMatrix4",
+      "file_type": "code",
+      "norm_label": "frommatrix4()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ur",
+      "label": "ur()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "fromMatrix4",
+      "file_type": "code",
+      "norm_label": "ur()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_getmaxscaleonaxis",
+      "label": "getMaxScaleOnAxis()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": "getMaxScaleOnAxis",
+      "file_type": "code",
+      "norm_label": "getmaxscaleonaxis()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ir",
+      "label": "ir()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": "getMaxScaleOnAxis",
+      "file_type": "code",
+      "norm_label": "ir()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_hr",
+      "label": "hr()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 36,
+      "community_name": "lookAt",
+      "file_type": "code",
+      "norm_label": "hr()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_lookat",
+      "label": "lookAt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 36,
+      "community_name": "lookAt",
+      "file_type": "code",
+      "norm_label": "lookat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_negate",
+      "label": "negate()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "negate",
+      "file_type": "code",
+      "norm_label": "negate()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_yi",
+      "label": "yi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "negate",
+      "file_type": "code",
+      "norm_label": "yi()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_oi",
+      "label": "Oi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "Oi",
+      "file_type": "code",
+      "norm_label": "oi()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_rotatex",
+      "label": "rotateX()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "Oi",
+      "file_type": "code",
+      "norm_label": "rotatex()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_setshaders",
+      "label": "setShaders()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "setShaders",
+      "file_type": "code",
+      "norm_label": "setshaders()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_si",
+      "label": "Si()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "setShaders",
+      "file_type": "code",
+      "norm_label": "si()",
+      "source_file": "js/ogl.js",
+      "source_location": "L6"
+    },
+    {
       "id": "js_ogl_setsize",
       "label": "setSize()",
       "_callable": true,
@@ -2881,7 +2665,19 @@
       "file_type": "code",
       "norm_label": "buildstrandspalette()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L195"
+      "source_location": "L357"
+    },
+    {
+      "id": "js_webgl_backgrounds_cancelanimationframe",
+      "label": "cancelAnimationFrame()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "cancelanimationframe()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L137"
     },
     {
       "id": "js_webgl_backgrounds_createoptimizedrenderer",
@@ -2892,6 +2688,30 @@
       "community_name": "webgl-backgrounds.js",
       "file_type": "code",
       "norm_label": "createoptimizedrenderer()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L180"
+    },
+    {
+      "id": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "label": "flushPendingResumeCallbacks()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "flushpendingresumecallbacks()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L57"
+    },
+    {
+      "id": "js_webgl_backgrounds_getoptimizeddpr",
+      "label": "getOptimizedDPR()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "getoptimizeddpr()",
       "source_file": "js/webgl-backgrounds.js",
       "source_location": "L18"
     },
@@ -2905,7 +2725,7 @@
       "file_type": "code",
       "norm_label": "hextorgb()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L323"
+      "source_location": "L485"
     },
     {
       "id": "js_webgl_backgrounds_hextorgbarr",
@@ -2917,7 +2737,7 @@
       "file_type": "code",
       "norm_label": "hextorgbarr()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1787"
+      "source_location": "L1953"
     },
     {
       "id": "js_webgl_backgrounds_hextovec4arr",
@@ -2929,7 +2749,7 @@
       "file_type": "code",
       "norm_label": "hextovec4arr()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1793"
+      "source_location": "L1959"
     },
     {
       "id": "js_webgl_backgrounds_initacidsquares",
@@ -2941,7 +2761,7 @@
       "file_type": "code",
       "norm_label": "initacidsquares()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1810"
+      "source_location": "L1976"
     },
     {
       "id": "js_webgl_backgrounds_initbalatro",
@@ -2953,7 +2773,7 @@
       "file_type": "code",
       "norm_label": "initbalatro()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2087"
+      "source_location": "L2253"
     },
     {
       "id": "js_webgl_backgrounds_initbalatro_update",
@@ -2965,7 +2785,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2170"
+      "source_location": "L2336"
     },
     {
       "id": "js_webgl_backgrounds_initdarkveil",
@@ -2977,7 +2797,7 @@
       "file_type": "code",
       "norm_label": "initdarkveil()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1493"
+      "source_location": "L1655"
     },
     {
       "id": "js_webgl_backgrounds_initdither",
@@ -2989,7 +2809,7 @@
       "file_type": "code",
       "norm_label": "initdither()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1320"
+      "source_location": "L1482"
     },
     {
       "id": "js_webgl_backgrounds_initdither_resize",
@@ -3001,7 +2821,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1372"
+      "source_location": "L1534"
     },
     {
       "id": "js_webgl_backgrounds_initferrofluid",
@@ -3013,7 +2833,7 @@
       "file_type": "code",
       "norm_label": "initferrofluid()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L845"
+      "source_location": "L1007"
     },
     {
       "id": "js_webgl_backgrounds_initlighttunnel",
@@ -3025,7 +2845,7 @@
       "file_type": "code",
       "norm_label": "initlighttunnel()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2456"
+      "source_location": "L2622"
     },
     {
       "id": "js_webgl_backgrounds_initmoltenmetal",
@@ -3037,7 +2857,7 @@
       "file_type": "code",
       "norm_label": "initmoltenmetal()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2195"
+      "source_location": "L2361"
     },
     {
       "id": "js_webgl_backgrounds_initplasmawave",
@@ -3049,7 +2869,7 @@
       "file_type": "code",
       "norm_label": "initplasmawave()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L579"
+      "source_location": "L741"
     },
     {
       "id": "js_webgl_backgrounds_initplasmawave_resize",
@@ -3061,7 +2881,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L640"
+      "source_location": "L802"
     },
     {
       "id": "js_webgl_backgrounds_initsiderays",
@@ -3073,7 +2893,7 @@
       "file_type": "code",
       "norm_label": "initsiderays()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L337"
+      "source_location": "L499"
     },
     {
       "id": "js_webgl_backgrounds_initsoftaurora",
@@ -3085,7 +2905,7 @@
       "file_type": "code",
       "norm_label": "initsoftaurora()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1091"
+      "source_location": "L1253"
     },
     {
       "id": "js_webgl_backgrounds_initstrands",
@@ -3097,7 +2917,7 @@
       "file_type": "code",
       "norm_label": "initstrands()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L206"
+      "source_location": "L368"
     },
     {
       "id": "js_webgl_backgrounds_initstrands_resize",
@@ -3109,7 +2929,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L283"
+      "source_location": "L445"
     },
     {
       "id": "js_webgl_backgrounds_inittopography",
@@ -3121,7 +2941,7 @@
       "file_type": "code",
       "norm_label": "inittopography()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2308"
+      "source_location": "L2474"
     },
     {
       "id": "js_webgl_backgrounds_initwebthreads",
@@ -3133,7 +2953,31 @@
       "file_type": "code",
       "norm_label": "initwebthreads()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1946"
+      "source_location": "L2112"
+    },
+    {
+      "id": "js_webgl_backgrounds_isenginesuspended",
+      "label": "isEngineSuspended()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "isenginesuspended()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L47"
+    },
+    {
+      "id": "js_webgl_backgrounds_observebgcontainer",
+      "label": "observeBgContainer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "observebgcontainer()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L68"
     },
     {
       "id": "js_webgl_backgrounds_origintoflip",
@@ -3145,7 +2989,7 @@
       "file_type": "code",
       "norm_label": "origintoflip()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L328"
+      "source_location": "L490"
     },
     {
       "id": "js_webgl_backgrounds_prepferrocolors",
@@ -3157,43 +3001,31 @@
       "file_type": "code",
       "norm_label": "prepferrocolors()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L823"
+      "source_location": "L985"
     },
     {
-      "id": "js_ogl_addchild",
-      "label": "addChild()",
+      "id": "js_webgl_backgrounds_readconfiguredfps",
+      "label": "readConfiguredFps()",
       "_callable": true,
       "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
       "file_type": "code",
-      "norm_label": "addchild()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
+      "norm_label": "readconfiguredfps()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L34"
     },
     {
-      "id": "js_ogl_addfrustumcull",
-      "label": "addFrustumCull()",
+      "id": "js_webgl_backgrounds_requestanimationframe",
+      "label": "requestAnimationFrame()",
       "_callable": true,
       "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
       "file_type": "code",
-      "norm_label": "addfrustumcull()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_createtexture",
-      "label": "createTexture()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "createtexture()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
+      "norm_label": "requestanimationframe()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L148"
     },
     {
       "id": "js_ogl_loadbuffers",
@@ -3206,18 +3038,6 @@
       "norm_label": "loadbuffers()",
       "source_file": "js/ogl.js",
       "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_onbeforerender",
-      "label": "onBeforeRender()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "onbeforerender()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
     },
     {
       "id": "js_ogl_parse",
@@ -3304,18 +3124,6 @@
       "source_location": "L193"
     },
     {
-      "id": "js_ogl_parsenodes",
-      "label": "parseNodes()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "parsenodes()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
-    },
-    {
       "id": "js_ogl_parseprimitives",
       "label": "parsePrimitives()",
       "_callable": true,
@@ -3352,18 +3160,6 @@
       "source_location": "L193"
     },
     {
-      "id": "js_ogl_parsetextures",
-      "label": "parseTextures()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "parsetextures()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
-    },
-    {
       "id": "js_ogl_populateskins",
       "label": "populateSkins()",
       "_callable": true,
@@ -3372,30 +3168,6 @@
       "community_name": "parse",
       "file_type": "code",
       "norm_label": "populateskins()",
-      "source_file": "js/ogl.js",
-      "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_removechild",
-      "label": "removeChild()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "removechild()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_removefrustumcull",
-      "label": "removeFrustumCull()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "removefrustumcull()",
       "source_file": "js/ogl.js",
       "source_location": "L193"
     },
@@ -3410,42 +3182,6 @@
       "norm_label": "resolveuri()",
       "source_file": "js/ogl.js",
       "source_location": "L193"
-    },
-    {
-      "id": "js_ogl_setparent",
-      "label": "setParent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "setparent()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "js_ogl_toarray",
-      "label": "toArray()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "toarray()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_updategeometry",
-      "label": "updateGeometry()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "parse",
-      "file_type": "code",
-      "norm_label": "updategeometry()",
-      "source_file": "js/ogl.js",
-      "source_location": "L111"
     },
     {
       "id": "js_ogl_ve",
@@ -3484,40 +3220,40 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_cross",
-      "label": "cross()",
+      "id": "js_ogl_bindframebuffer",
+      "label": "bindFramebuffer()",
       "_callable": true,
       "_origin": "ast",
       "community": 7,
       "community_name": "intersectBounds",
       "file_type": "code",
-      "norm_label": "cross()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_dot",
-      "label": "dot()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "intersectBounds",
-      "file_type": "code",
-      "norm_label": "dot()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "js_ogl_dt",
-      "label": "Dt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "intersectBounds",
-      "file_type": "code",
-      "norm_label": "dt()",
+      "norm_label": "bindframebuffer()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_castmouse",
+      "label": "castMouse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "castmouse()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_distance",
+      "label": "distance()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "distance()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "js_ogl_ei",
@@ -3532,28 +3268,64 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_ge",
-      "label": "ge()",
+      "id": "js_ogl_enable",
+      "label": "enable()",
       "_callable": true,
       "_origin": "ast",
       "community": 7,
       "community_name": "intersectBounds",
       "file_type": "code",
-      "norm_label": "ge()",
+      "norm_label": "enable()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_getbarycoord",
-      "label": "getBarycoord()",
+      "id": "js_ogl_er",
+      "label": "er()",
       "_callable": true,
       "_origin": "ast",
       "community": 7,
       "community_name": "intersectBounds",
       "file_type": "code",
-      "norm_label": "getbarycoord()",
+      "norm_label": "er()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_getrenderlist",
+      "label": "getRenderList()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "getrenderlist()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_gettranslation",
+      "label": "getTranslation()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "gettranslation()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_gi",
+      "label": "gi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "gi()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "js_ogl_intersectbounds",
@@ -3592,18 +3364,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_intersectplane",
-      "label": "intersectPlane()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "intersectBounds",
-      "file_type": "code",
-      "norm_label": "intersectplane()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_intersectsphere",
       "label": "intersectSphere()",
       "_callable": true,
@@ -3616,18 +3376,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_intersecttriangle",
-      "label": "intersectTriangle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "intersectBounds",
-      "file_type": "code",
-      "norm_label": "intersecttriangle()",
-      "source_file": "js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "js_ogl_inverse",
       "label": "inverse()",
       "_callable": true,
@@ -3636,6 +3384,42 @@
       "community_name": "intersectBounds",
       "file_type": "code",
       "norm_label": "inverse()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_len",
+      "label": "len()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "len()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_me",
+      "label": "me()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "me()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ot",
+      "label": "ot()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "ot()",
       "source_file": "js/ogl.js",
       "source_location": "L2"
     },
@@ -3664,6 +3448,18 @@
       "source_location": "L8"
     },
     {
+      "id": "js_ogl_render",
+      "label": "render()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "render()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "js_ogl_scalerotatematrix4",
       "label": "scaleRotateMatrix4()",
       "_callable": true,
@@ -3676,16 +3472,40 @@
       "source_location": "L2"
     },
     {
-      "id": "js_ogl_t",
-      "label": "$t()",
+      "id": "js_ogl_setdepthmask",
+      "label": "setDepthMask()",
       "_callable": true,
       "_origin": "ast",
       "community": 7,
       "community_name": "intersectBounds",
       "file_type": "code",
-      "norm_label": "$t()",
+      "norm_label": "setdepthmask()",
       "source_file": "js/ogl.js",
-      "source_location": "L2"
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_setstencilmask",
+      "label": "setStencilMask()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "setstencilmask()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_setviewport",
+      "label": "setViewport()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "setviewport()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
     },
     {
       "id": "js_ogl_transformdirection",
@@ -3700,6 +3520,18 @@
       "source_location": "L2"
     },
     {
+      "id": "js_ogl_traverse",
+      "label": "traverse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "traverse()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "js_ogl_ui",
       "label": "Ui()",
       "_callable": true,
@@ -3708,6 +3540,54 @@
       "community_name": "intersectBounds",
       "file_type": "code",
       "norm_label": "ui()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_unproject",
+      "label": "unproject()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "unproject()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_updatefrustum",
+      "label": "updateFrustum()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "updatefrustum()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_updatematrix",
+      "label": "updateMatrix()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "updatematrix()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_updatematrixworld",
+      "label": "updateMatrixWorld()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "intersectBounds",
+      "file_type": "code",
+      "norm_label": "updatematrixworld()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -3748,14 +3628,14 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_zt",
-      "label": "Zt()",
+      "id": "js_ogl_add",
+      "label": "add()",
       "_callable": true,
       "_origin": "ast",
-      "community": 7,
-      "community_name": "intersectBounds",
+      "community": 9,
+      "community_name": "multiply",
       "file_type": "code",
-      "norm_label": "zt()",
+      "norm_label": "add()",
       "source_file": "js/ogl.js",
       "source_location": "L2"
     },
@@ -3772,18 +3652,6 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_bindattributes",
-      "label": "bindAttributes()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "multiply",
-      "file_type": "code",
-      "norm_label": "bindattributes()",
-      "source_file": "js/ogl.js",
-      "source_location": "L2"
-    },
-    {
       "id": "js_ogl_bt",
       "label": "Bt()",
       "_callable": true,
@@ -3796,16 +3664,16 @@
       "source_location": "L8"
     },
     {
-      "id": "js_ogl_createvao",
-      "label": "createVAO()",
+      "id": "js_ogl_constructor_v",
+      "label": "v()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
       "community_name": "multiply",
       "file_type": "code",
-      "norm_label": "createvao()",
+      "norm_label": "v()",
       "source_file": "js/ogl.js",
-      "source_location": "L2"
+      "source_location": "L8"
     },
     {
       "id": "js_ogl_di",
@@ -3868,6 +3736,174 @@
       "source_location": "L8"
     },
     {
+      "id": "js_ogl_ht",
+      "label": "Ht()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "ht()",
+      "source_file": "js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "js_ogl_is",
+      "label": "Is()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "is()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_c",
+      "label": "C()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "c()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_ds",
+      "label": "ds()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "ds()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_f",
+      "label": "F()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "f()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_j",
+      "label": "J()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "j()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_n",
+      "label": "N()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "n()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_nt",
+      "label": "nt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "nt()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_ps",
+      "label": "ps()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "ps()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_q",
+      "label": "Q()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "q()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_us",
+      "label": "us()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "us()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_is_w",
+      "label": "W()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "w()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_ks_w_l",
+      "label": "L()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "l()",
+      "source_file": "js/ogl.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "js_ogl_le",
+      "label": "le()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "le()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "js_ogl_lr",
       "label": "lr()",
       "_callable": true,
@@ -3904,6 +3940,42 @@
       "source_location": "L2"
     },
     {
+      "id": "js_ogl_orthographic",
+      "label": "orthographic()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "orthographic()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_pe",
+      "label": "pe()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "pe()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_perspective",
+      "label": "perspective()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "perspective()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "js_ogl_pt",
       "label": "Pt()",
       "_callable": true,
@@ -3936,6 +4008,18 @@
       "community_name": "multiply",
       "file_type": "code",
       "norm_label": "se()",
+      "source_file": "js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "js_ogl_updateprojectionmatrix",
+      "label": "updateProjectionMatrix()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "updateprojectionmatrix()",
       "source_file": "js/ogl.js",
       "source_location": "L8"
     },
@@ -5283,6 +5367,17 @@
       "source_location": "L1"
     },
     {
+      "id": "js_webgl_backgrounds_activerafhandles",
+      "label": "activeRafHandles",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "activerafhandles",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L134"
+    },
+    {
       "id": "js_webgl_backgrounds_optimized_dpr",
       "label": "OPTIMIZED_DPR",
       "_origin": "ast",
@@ -5291,7 +5386,29 @@
       "file_type": "code",
       "norm_label": "optimized_dpr",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L11"
+      "source_location": "L32"
+    },
+    {
+      "id": "js_webgl_backgrounds_pendingresumecallbacks",
+      "label": "pendingResumeCallbacks",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "pendingresumecallbacks",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L16"
+    },
+    {
+      "id": "js_webgl_backgrounds_targetshaderfps",
+      "label": "targetShaderFps",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "targetshaderfps",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L44"
     },
     {
       "id": "docs_architecture",
@@ -10072,6 +10189,42 @@
       "weight": 1.0
     },
     {
+      "source": "js_webgl_backgrounds_createoptimizedrenderer",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "target": "js_webgl_backgrounds_isenginesuspended",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
       "source": "js_webgl_backgrounds_initacidsquares",
       "target": "js_webgl_backgrounds_createoptimizedrenderer",
       "relation": "calls",
@@ -10080,7 +10233,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1820",
+      "source_location": "L1986",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initacidsquares",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1988",
       "weight": 1.0
     },
     {
@@ -10092,7 +10257,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1890",
+      "source_location": "L2056",
       "weight": 1.0
     },
     {
@@ -10104,7 +10269,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1908",
+      "source_location": "L2074",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initacidsquares",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2099",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initacidsquares",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2104",
       "weight": 1.0
     },
     {
@@ -10116,7 +10305,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2094",
+      "source_location": "L2260",
       "weight": 1.0
     },
     {
@@ -10128,7 +10317,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2154",
+      "source_location": "L2320",
       "weight": 1.0
     },
     {
@@ -10140,7 +10329,43 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2167",
+      "source_location": "L2333",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initbalatro",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2341",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initbalatro",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2353",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initbalatro_update",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2337",
       "weight": 1.0
     },
     {
@@ -10152,7 +10377,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1502",
+      "source_location": "L1664",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdarkveil",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1665",
       "weight": 1.0
     },
     {
@@ -10164,7 +10401,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1538",
+      "source_location": "L1700",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdarkveil",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1710",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdarkveil",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1716",
       "weight": 1.0
     },
     {
@@ -10176,7 +10437,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1330",
+      "source_location": "L1492",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdither",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1555",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdither",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1566",
       "weight": 1.0
     },
     {
@@ -10188,7 +10473,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L862",
+      "source_location": "L1024",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initferrofluid",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1025",
       "weight": 1.0
     },
     {
@@ -10200,7 +10497,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L875",
+      "source_location": "L1037",
       "weight": 1.0
     },
     {
@@ -10212,7 +10509,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L921",
+      "source_location": "L1083",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initferrofluid",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1108",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initferrofluid",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1131",
       "weight": 1.0
     },
     {
@@ -10224,7 +10545,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2464",
+      "source_location": "L2630",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initlighttunnel",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2632",
       "weight": 1.0
     },
     {
@@ -10236,7 +10569,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2527",
+      "source_location": "L2693",
       "weight": 1.0
     },
     {
@@ -10248,7 +10581,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2541",
+      "source_location": "L2707",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initlighttunnel",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2728",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initlighttunnel",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2733",
       "weight": 1.0
     },
     {
@@ -10260,7 +10617,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2204",
+      "source_location": "L2370",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initmoltenmetal",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2372",
       "weight": 1.0
     },
     {
@@ -10272,7 +10641,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2264",
+      "source_location": "L2430",
       "weight": 1.0
     },
     {
@@ -10284,7 +10653,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2278",
+      "source_location": "L2444",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initmoltenmetal",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2462",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initmoltenmetal",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2467",
       "weight": 1.0
     },
     {
@@ -10296,7 +10689,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L591",
+      "source_location": "L753",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initplasmawave",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L755",
       "weight": 1.0
     },
     {
@@ -10308,7 +10713,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L616",
+      "source_location": "L778",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initplasmawave",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L823",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initplasmawave",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L829",
       "weight": 1.0
     },
     {
@@ -10320,7 +10749,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L350",
+      "source_location": "L512",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsiderays",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L513",
       "weight": 1.0
     },
     {
@@ -10332,7 +10773,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L426",
+      "source_location": "L588",
       "weight": 1.0
     },
     {
@@ -10344,7 +10785,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L431",
+      "source_location": "L593",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsiderays",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L624",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsiderays",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L633",
       "weight": 1.0
     },
     {
@@ -10356,7 +10821,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1107",
+      "source_location": "L1269",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsoftaurora",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1270",
       "weight": 1.0
     },
     {
@@ -10368,7 +10845,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1122",
+      "source_location": "L1284",
       "weight": 1.0
     },
     {
@@ -10380,7 +10857,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1146",
+      "source_location": "L1308",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsoftaurora",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1321",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsoftaurora",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1330",
       "weight": 1.0
     },
     {
@@ -10392,7 +10893,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L226",
+      "source_location": "L388",
       "weight": 1.0
     },
     {
@@ -10404,7 +10905,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L247",
+      "source_location": "L409",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initstrands",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L459",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initstrands",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L472",
       "weight": 1.0
     },
     {
@@ -10416,7 +10941,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2317",
+      "source_location": "L2483",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_inittopography",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2485",
       "weight": 1.0
     },
     {
@@ -10428,7 +10965,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2386",
+      "source_location": "L2552",
       "weight": 1.0
     },
     {
@@ -10440,7 +10977,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2406",
+      "source_location": "L2572",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_inittopography",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2610",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_inittopography",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2615",
       "weight": 1.0
     },
     {
@@ -10452,7 +11013,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1955",
+      "source_location": "L2121",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initwebthreads",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2123",
       "weight": 1.0
     },
     {
@@ -10464,7 +11037,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2032",
+      "source_location": "L2198",
       "weight": 1.0
     },
     {
@@ -10476,7 +11049,55 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2050",
+      "source_location": "L2216",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initwebthreads",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2241",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initwebthreads",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2246",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_observebgcontainer",
+      "target": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_requestanimationframe",
+      "target": "js_webgl_backgrounds_isenginesuspended",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -15107,24 +15728,57 @@
     },
     {
       "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_initferrofluid",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1007",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
       "target": "js_webgl_backgrounds_initsoftaurora",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1091",
+      "source_location": "L1253",
       "weight": 1.0
     },
     {
       "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_optimized_dpr",
+      "target": "js_webgl_backgrounds_activerafhandles",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L11",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L148",
       "weight": 1.0
     },
     {
@@ -15135,7 +15789,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1320",
+      "source_location": "L1482",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_pendingresumecallbacks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -15146,34 +15811,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1493",
+      "source_location": "L1655",
       "weight": 1.0
     },
     {
       "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_hextorgbarr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1787",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_hextovec4arr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1793",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_createoptimizedrenderer",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -15184,13 +15827,46 @@
     },
     {
       "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_createoptimizedrenderer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_hextorgbarr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1953",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_hextovec4arr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1959",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
       "target": "js_webgl_backgrounds_initacidsquares",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1810",
+      "source_location": "L1976",
       "weight": 1.0
     },
     {
@@ -15201,29 +15877,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1946",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_buildstrandspalette",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L195",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_initstrands",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L206",
+      "source_location": "L2112",
       "weight": 1.0
     },
     {
@@ -15234,7 +15888,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2087",
+      "source_location": "L2253",
       "weight": 1.0
     },
     {
@@ -15245,7 +15899,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2195",
+      "source_location": "L2361",
       "weight": 1.0
     },
     {
@@ -15256,7 +15910,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2308",
+      "source_location": "L2474",
       "weight": 1.0
     },
     {
@@ -15267,7 +15921,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2456",
+      "source_location": "L2622",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_optimized_dpr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_readconfiguredfps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_buildstrandspalette",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L357",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_initstrands",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L368",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_targetshaderfps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_isenginesuspended",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -15278,7 +15998,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L323",
+      "source_location": "L485",
       "weight": 1.0
     },
     {
@@ -15289,7 +16009,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L328",
+      "source_location": "L490",
       "weight": 1.0
     },
     {
@@ -15300,7 +16020,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L337",
+      "source_location": "L499",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_observebgcontainer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -15311,7 +16053,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L579",
+      "source_location": "L741",
       "weight": 1.0
     },
     {
@@ -15322,18 +16064,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L823",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_initferrofluid",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L845",
+      "source_location": "L985",
       "weight": 1.0
     },
     {
@@ -15344,7 +16075,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L640",
+      "source_location": "L802",
       "weight": 1.0
     },
     {
@@ -15355,7 +16086,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L283",
+      "source_location": "L445",
       "weight": 1.0
     },
     {
@@ -15642,7 +16373,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2175",
+      "source_location": "L2341",
       "weight": 1.0
     },
     {
@@ -15654,7 +16385,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1380",
+      "source_location": "L1542",
       "weight": 1.0
     },
     {
@@ -15666,7 +16397,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L651",
+      "source_location": "L813",
       "weight": 1.0
     },
     {
@@ -15678,7 +16409,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L292",
+      "source_location": "L454",
       "weight": 1.0
     },
     {
@@ -15791,5 +16522,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ac879c9583e83da5e126e91e759879fd62877a58"
+  "built_at_commit": "cfaec0518ffb1c8af451e8e34feaa89fc6d5097c"
 }
